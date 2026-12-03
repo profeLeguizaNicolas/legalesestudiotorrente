@@ -1,0 +1,327 @@
+/* Celulares pequeños */
+@media (max-width: 360px) {
+    html {
+        visibility: hidden;
+    }
+
+    html.loaded {
+        visibility: visible;
+    }
+
+    * {
+        margin: 0px;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html,
+    body {
+        width: 100%;
+        min-height: 100%;
+
+    }
+
+    .styleCelularP {
+        width: 100%;
+        display: block;
+    }
+
+    html.loaded {
+        visibility: visible;
+    }
+
+    header {
+        width: 359px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .navegador {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        background-color: #ffffffe8;
+        height: 10vh;
+        border-bottom: 0.5px rgb(240, 234, 234) solid;
+    }
+
+    header {
+        height: 10vh;
+        width: 100vw;
+        position: fixed;
+        z-index: 1000;
+        top: 0;
+        left: 0;
+
+        background-color: #ffffff4e;
+    }
+
+    .navimg {
+        width: 14vw;
+        height: 10vh;
+    }
+
+    .sec1 {
+        width: 20vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .sec2 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menuHambur {
+        margin-right: 5vw;
+        font-size: 40px;
+        font-weight: 400;
+    }
+
+    .bNav {
+        width: 50vw;
+        height: 8vh;
+        margin-right: 5vw;
+
+        border-radius: 20px;
+        border: none;
+        color: aliceblue;
+        font-size: large;
+        background-color: #822579;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+    .cuerpo {
+        width: 100%;
+
+
+        padding-top: 10vh;
+
+
+    }
+
+    .secCuerpo {
+        display: flex;
+        background: linear-gradient(to right,
+                #7e2a83 0%,
+                #a879b0 30%,
+                #e5e5f5 50%,
+                #ffffff 75%);
+        width: 100%;
+        height: 55.3vh;
+        border-bottom: 2px goldenrod solid;
+    }
+
+    .retrato {
+        position: relative;
+        right: 12vw;
+        margin-top: 5vh;
+        width: 65vw;
+        height: 50vh;
+    }
+
+    .arti-img {
+        width: 40vw;
+    }
+
+    .arti-p {
+        right: 15vw;
+        width: 50vw;
+        height: 65vh;
+        margin-left: 8vw;
+        display: block;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        color: black;
+    }
+
+    h1 {
+        top: 20px;
+        width: 230px;
+        font-size: 24px;
+        position: relative;
+        left: -60px;
+        font-family: 'Playfair Display', Georgia, serif;
+        font-weight: 700;
+        color: #172554;
+    }
+
+    .arti-parra1 {
+        font-family: 'Lora', Georgia, serif;
+        font-size: 19px;
+        font-weight: 500;
+        font-style: normal;
+        line-height: 1.5;
+        color: #0b0e1a;
+        text-align: center;
+        margin-top: 35px;
+        margin-bottom: 5px;
+    }
+
+    .arti-parra2 {
+        font-family: 'Lora', Georgia, serif;
+        font-size: 19px;
+        font-weight: 500;
+        font-style: normal;
+        line-height: 1.5;
+        color: #0c101c;
+        text-align: center;
+    }
+
+    .ftitulo {
+        margin-top: 2vh;
+        width: 360px;
+        justify-content: center;
+        font-size: 11px;
+        line-height: 1.4;
+        display: flex;
+        font-weight: 400;
+        color: #822579;
+    }
+
+    .tftitulo {
+        font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+    }
+
+
+    h2 {
+        margin-left: 5vw;
+        font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+    }
+
+    .purpura {
+        color: #822579;
+    }
+
+    fieldset {
+        margin: 15px 5px 15px 5px;
+        border: #7e2a83 2px solid;
+        border-radius: 10px;
+    }
+
+    .familiar {
+        display: flex;
+        margin-top: 2vh;
+    }
+
+    .imgFamilia {
+        width: 22vw;
+        height: 20vh;
+    }
+
+    .pfamiliar {
+        margin: 10px;
+        font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    h3 {
+        font-size: 14px;
+        font-style: italic;
+        font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 1vh;
+        text-decoration: underline;
+        color: #7e2a83;
+    }
+
+    p {
+        font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+        text-align: center;
+        font-weight: 600;
+    }
+
+    .scomercial {
+        display: flex;
+    }
+
+    .pcomercial {
+        font-weight: 600;
+        margin: 10px;
+        font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+        font-size: 13px;
+    }
+
+    .sucesiones {
+        display: flex;
+        margin-bottom: 3vh;
+    }
+
+    .psucecion {
+        margin: 5px;
+    }
+
+    .imgSucesion {
+        width: 18vw;
+        height: 15vh;
+        margin: 5px;
+    }
+
+    .imgDaño {
+        width: 20vw;
+        height: 17vh;
+        margin: 5px;
+    }
+
+    .daño {
+        display: flex;
+    }
+
+    article {
+        border-bottom: 2px goldenrod solid;
+    }
+
+    footer {
+
+        width: 360px;
+        height: 30vh;
+        background-color: #11172d;
+        color: rgb(247, 244, 240);
+    }
+
+    .tfooter {
+        margin-left: 3vw;
+        display: flex;
+        top: 5vh;
+        font-size: 11px;
+        line-height: 1.4;
+        font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+    }
+
+    .logoF {
+        width: 20vw;
+        height: 10vh;
+    }
+
+    .flogo {
+        margin-top: 2vh;
+        width: 100vw;
+        display: flex;
+        justify-content: center;
+    }
+
+    .Flogo {
+        width: 100vw;
+        justify-content: center;
+    }
+
+    .flogoTexto {
+        font-weight: 400;
+        font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+        font-size: 14px;
+        line-height: 1.6em;
+        color: #B5ACBA
+    }
+
+    @font-face {
+        font-family: 'Manrope';
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url(https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggqxSvfedN62Zw.woff2) format('woff2');
+        unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+    }
+}
