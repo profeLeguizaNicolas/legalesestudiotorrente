@@ -1,0 +1,22 @@
+/* Celulares */
+@media (min-width: 361px) and (max-width: 480px) {
+    .style{
+        display: none;
+    }
+   .styleCelularP {
+        display: none;
+    } /*
+    .styleCelular {
+        width: 100%;
+        display: block;
+    }
+    .navimg{
+        width: 20vw;
+        height: 20vh;
+    }
+    header{
+        background-color: aqua;
+        width: 20vw;
+        height: 20vh;
+    }*/
+}

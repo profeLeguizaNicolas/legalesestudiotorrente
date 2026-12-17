@@ -1,0 +1,9 @@
+/* Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+    .celularPequeño {
+        display: none;
+    }
+    .style{
+        display: none;
+    }
+}
