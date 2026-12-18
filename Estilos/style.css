@@ -1,6 +1,11 @@
 /* Notebooks y escritorio */
-@media (min-width: 300px) and (max-width: 9999px) {
+@media (min-width: 300px) and (max-width: 799px) {
 
+    @media (min-width: 800px) and (max-width: 1600px) {
+                    .retrato{
+                        width: 20vw;
+                    }
+                }
     /*Encabezado fixed*/
     .menuHambur {
         display: none;
@@ -605,10 +610,7 @@
                         text-align: center;
                         width: 80vw;
                     }
-                    @media (min-width: 800px) and (max-width: 1600px) {}
-                    .retrato{
-                        width: 20vw;
-                    }
+                    
                 }
             }
         }
