@@ -1,0 +1,613 @@
+/* Notebooks y escritorio */
+@media (min-width: 300px) and (max-width: 520px) {
+
+    /*Encabezado fixed*/
+    .menuHambur {
+        display: none;
+    }
+
+    * {
+        margin: 0;
+    }
+
+    header {
+        background-color: rgba(255, 255, 255, 0.901);
+        position: fixed;
+        width: 100%;
+        height: 12vh;
+        border-bottom: 0.5px goldenrod solid;
+        z-index: 1000;
+    }
+
+    .navimg {
+        width: 9vw;
+        height: 7vh;
+        margin-left: 1vw;
+        margin-top: 2vh;
+    }
+
+    .f {
+        display: flex;
+    }
+
+    .f2 {
+        display: flex;
+        width: 97%;
+        justify-content: space-around;
+    }
+
+    h1 {
+        color: #b742ab;
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+        margin-left: 1vw;
+        font-size: 20px;
+    }
+
+    .dorado {
+        color: goldenrod;
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+        margin-left: 1vw;
+
+    }
+
+    .sec1 {
+        margin-left: -5px;
+        display: flex;
+        align-items: center;
+        width: 40vw;
+    }
+
+    .sec2 {
+        width: 60vw;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        margin-bottom: 0.5vh;
+    }
+
+    .bNav {
+        padding: 8px;
+        font-size: 15px;
+        border: none;
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 500;
+        font-style: normal;
+        margin-left: -5px;
+        background-color: #b742ab;
+        border-width: 10px;
+        color: aliceblue;
+        border-radius: 5px 0px 5px 0px;
+    }
+
+    .bNavc {
+        border-radius: 5px 0px 5px 0px;
+        background-color: #b742ab;
+        padding: 8px;
+        font-size: 15px;
+        border: none;
+        color: aliceblue;
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 500;
+        font-style: normal;
+
+
+    }
+
+    /*
+    /*Cuerpo*/
+
+    .secCuerpo {
+
+        padding-top: 14vh;
+        width: 100%;
+        height: 60vh;
+        background: linear-gradient(to top, #822579 0%, white 65%);
+        border-bottom: 2px solid goldenrod;
+    }
+
+    .retrato {
+        z-index: 1;
+        position: relative;
+        left: 4.5vw;
+        width: 43vw;
+        height: 60vh;
+
+    }
+
+    hr {
+        margin-bottom: 8%;
+    }
+
+    .arti-p {
+        width: 30vw;
+    }
+
+    .arti-img {
+        margin-left: 1vw;
+        width: 99vw;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    h2 {
+        width: 50vw;
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        color: goldenrod;
+        font-style: normal;
+        margin-top: 1vh;
+        margin-left: 1vw;
+        font-size: 35px;
+    }
+
+    em {
+        font-style: normal;
+        font-weight: 600;
+    }
+
+    .arti-parra1 {
+        width: 48vw;
+
+        @media (min-width: 300px) and (max-width: 710px) {
+            width: 40vw;
+            font-size: 15px;
+        }
+
+        font-family: 'Lucida Sans',
+        'Lucida Sans Regular',
+        'Lucida Grande',
+        'Lucida Sans Unicode',
+        Geneva,
+        Verdana,
+        sans-serif;
+
+        font-weight: 900;
+        letter-spacing: 0.1em;
+        font-style: normal;
+        margin-top: 1vh;
+        margin-left: 1vw;
+        font-size: 20px;
+    }
+
+    .arti-parra2 {
+
+        width: 48vw;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+        font-weight: 900;
+        letter-spacing: 0.1em;
+        font-style: normal;
+        margin-top: 1vh;
+        margin-left: 1vw;
+        font-size: 20px;
+    }
+
+    .ftitulo {
+        padding-top: 2vh;
+        width: 99vw;
+        display: flex;
+        justify-content: center;
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+
+        font-style: normal;
+        margin-left: 1vw;
+        font-size: 20px;
+        color: #822579;
+    }
+
+    h3 {
+        width: 50vw;
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        margin-left: 0.5vw;
+        font-style: normal;
+        margin-left: 1vw;
+        font-size: 20px;
+        color: goldenrod;
+        padding-bottom: 1vw;
+    }
+
+    main {
+        padding-bottom: 5%;
+        border-bottom: goldenrod 2px solid;
+    }
+
+    fieldset {
+        border: 3px solid darkblue;
+        border-radius: 10px;
+        width: 90%;
+
+        margin: auto;
+        box-sizing: content-box;
+        overflow: hidden;
+    }
+
+    .familiar {
+        display: flex;
+    }
+
+    .imgmain {
+        width: 10vw;
+        height: 10vh;
+    }
+
+    .tmain {
+
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        color: #822579;
+        text-decoration: underline;
+        text-decoration-thickness: 0.5px;
+        text-underline-offset: 2px;
+        font-style: normal;
+        margin-left: 1vw;
+        font-size: 18px;
+    }
+
+    .pmain {
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        font-style: normal;
+        margin-left: 1vw;
+        font-size: 16px;
+        padding-bottom: 2vh;
+    }
+
+    .f {
+        display: flex;
+    }
+
+    footer {
+
+        width: 100vw;
+        background-color: #11172d;
+        color: #B5ACBA;
+    }
+
+    a {
+        color: #b742ab;
+        letter-spacing: 0.15em;
+        text-decoration-thickness: 0.5px;
+        text-underline-offset: 2px;
+    }
+
+    .a2 {
+        color: rgb(173, 213, 173);
+        letter-spacing: 0.2em;
+        text-decoration: underline;
+        text-decoration-thickness: 0.5px;
+        text-underline-offset: 2px;
+    }
+
+
+    .tfooter {
+        margin-left: 2%;
+        margin-bottom: 4%;
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 700;
+        font-style: normal;
+        font-size: 18px;
+    }
+
+    .Flogo {
+        width: 48%;
+        text-align: center;
+        box-sizing: content-box;
+    }
+
+    .logoF {
+        width: 35%;
+        height: 35%;
+        margin-bottom: 8%;
+    }
+
+    .flogo {
+        width: 80%;
+        text-align: center;
+    }
+
+    .flogoTexto {
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        text-align: left;
+        font-style: normal;
+        margin-left: 4%;
+        font-size: 15px;
+        width: 75%;
+        margin-bottom: 4%;
+    }
+
+    .servicios {
+        width: 48%;
+        box-sizing: content-box;
+    }
+
+    h6 {
+        font-family: "Playfair Display", serif;
+        font-optical-sizing: auto;
+        font-weight: 600;
+        text-align: left;
+        font-style: normal;
+        color: goldenrod;
+        font-size: 20px;
+        margin-bottom: 3%;
+    }
+
+    .block {
+        display: block;
+
+    }
+
+    li {
+        margin-bottom: 3%;
+    }
+
+    .fin {
+        font-size: 12px;
+
+
+    }
+
+    .fin2 {
+        width: 50%;
+        display: flex;
+        justify-content: space-evenly;
+        font-size: 12px;
+
+
+    }
+
+    .final {
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .whatsapp {
+        position: fixed;
+        width: 10%;
+        height: 10%;
+        right: 25px;
+        bottom: 25px;
+
+        background-color: #25d3655f;
+        border-radius: 50%;
+        padding: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        z-index: 1000;
+    }
+
+    .whatsapp img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .f3 {
+        display: flex;
+    }
+
+    @media (min-width: 299px) and (max-width: 710px) {
+        h1 {
+            width: 30vw;
+            font-size: 15px;
+        }
+
+        h2 {
+            font-size: 24px;
+        }
+
+        .arti-parra2 {
+            width: 40vw;
+            font-size: 15px;
+        }
+
+        .arti-parra1 {
+            width: 40vw;
+            font-size: 15px;
+        }
+
+        .bNav {
+            padding: 10px 2px 10px 2px;
+            font-size: 12px;
+            border: none;
+            font-family: "Playfair Display", serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            margin-left: -5px;
+            background-color: #b742ab;
+            border-width: 10px;
+            color: aliceblue;
+
+        }
+
+        .bNavc {
+
+
+            padding: 10px 2px 10px 2px;
+
+            font-size: 12px;
+            border: none;
+            color: aliceblue;
+            font-family: "Playfair Display", serif;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+
+
+        }
+
+        @media (min-width: 299px) and (max-width: 520px) {
+            .bNavc {
+                display: none;
+            }
+
+            .bNav {
+                display: none;
+            }
+
+            .menuHambur {
+                margin-top: 5%;
+                display: flex;
+                font-size: 30px;
+                font-weight: 400;
+                border: 0.5px solid grey;
+                border-radius: 10px;
+                padding: 5px 10px 5px 10px;
+            }
+
+            h1 {
+                width: 75vw;
+                font-size: 20px;
+            }
+
+            .sec1 {
+                width: 80vw;
+            }
+
+            .sec2 {
+                width: 20vw;
+            }
+
+            .tftitulo {
+                font-size: 15px;
+            }
+
+            h3 {
+                width: 80vw;
+                margin-bottom: 2%;
+            }
+
+            .navimg {
+                margin-left: 4%;
+            }
+
+            .imgmain {
+                width: 20vw;
+                height: 20vh;
+            }
+
+            fieldset {
+                width: 90%;
+            }
+
+            .tmain {
+                width: 50vw;
+            }
+
+            .pmain {
+                width: 60vw;
+            }
+
+            .secCuerpo {
+                width: 100vw;
+            }
+
+            .f3 {
+                display: block;
+            }
+
+            .Flogo {
+                width: 100vw;
+            }
+
+            .flogo {
+                width: 100vw;
+            }
+
+            .flogoTexto {
+                width: 95vw;
+
+            }
+
+            .servicios {
+                width: 98vw;
+                margin-left: 2%;
+                margin-top: 20%;
+            }
+
+            ul {
+                margin-left: 5%;
+                width: 65vw;
+            }
+
+            .whatsapp {
+
+                width: 10%;
+                height: 10%;
+                right: 18px;
+                bottom: 50px;
+
+                background-color: #25d3655f;
+                border-radius: 50%;
+                padding-left: 5%;
+                padding-right: 5%;
+                padding-top: 2%;
+                padding-bottom: 2%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                z-index: 1000;
+            }
+
+            @media (min-width: 300px) and (max-width: 430px) {
+                .final {
+             
+                    margin-left: 5%;
+                    margin-top: 5%;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 20px;
+                }
+                .fin2{
+                    width: 90%;
+                }
+                .elem{
+                    width: 30%;
+                    margin: 2%;
+                }
+                @media (min-width: 300px) and (max-width: 420px) {
+                    .retrato{
+                        display: none;
+                    }
+                    .arti-p{
+                        width: 70vw;
+                    }
+                    h2{
+                        margin-left: -7%;
+                        width: 80vw;
+                        font-size: 1.4rem;
+                        margin-bottom: 5%;
+                    }
+                    .arti-parra1, .arti-parra2{
+                        margin-left: -7%;
+                        font-size:1.1rem;
+                        text-align: center;
+                        width: 80vw;
+                    }
+                    
+                }
+            }
+        }
+    }
+}
