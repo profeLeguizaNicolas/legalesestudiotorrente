@@ -605,7 +605,10 @@
                         text-align: center;
                         width: 80vw;
                     }
-                    
+                    @media (min-width: 800px) and (max-width: 1600px) {}
+                    .retrato{
+                        width: 20vw;
+                    }
                 }
             }
         }
