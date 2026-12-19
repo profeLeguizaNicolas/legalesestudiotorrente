@@ -614,13 +614,7 @@
                         font-size: 1.1rem;
                         text-align: center;
                         width: 80vw;
-                    }
-
-                    @media (min-width: 800px) and (max-width: 9999px) {
-                        .retrato {
-                            width: 20vw;
-                        }
-                    }
+                    }       
                 }
             }
         }
